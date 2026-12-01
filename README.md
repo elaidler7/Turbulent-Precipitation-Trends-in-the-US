@@ -3,7 +3,7 @@
 Erica Laidler
 2023-08-31
 
-##Introduction
+## Introduction
 
 Erratic weather may be the new normal for the children who grow up in
 the world today. In the wake of a worsening climate crisis, likely the
@@ -30,7 +30,7 @@ dramatic seasonal differences. My second research goal is to determine
 if the weather patterns for any of these erratic states have changed
 significantly in the last century.
 
-##Findings
+## Findings
 
 In 2021, Alaska had the highest monthly precipitation measurement, at
 28.78 inches. Ten states, including Arizona, California, Colorado, and
@@ -43,7 +43,7 @@ particularly dramatic increase in extreme weather patterns during the
 years since 1895. More research is necessary to determine if this is a
 statistically significant trend.
 
-##Data
+## Data
 
 This research uses a dataset from the National Centers for Environmental
 Information, which provides detailed climate data in the US. It can be
@@ -52,7 +52,7 @@ This particular data set contains records of the total precipitation
 which fell in each state region over the course of every month from 1895
 to 2022. It is updated monthly, and published online for public use.
 
-##Tidying the Data
+## Tidying the Data
 
 Structuring the data set into a more useful, easily comprehensible form
 required significant tidying. In the original data set, the row names
@@ -109,7 +109,7 @@ originated, but my guess is that the data was collected mid-way through
 2022, meaning that they left a lot of entries with negative default
 values.
 
-##Understanding the Data
+## Understanding the Data
 
 The first research goal was to determine which state had the highest
 precipitation measurement, lowest measurement, and greatest range in
@@ -188,7 +188,7 @@ the state, as we earlier learned that the highest precipitation
 measurement was around 20.16 inches. It seems that there are high-lying
 outliers in Louisiana in June.
 
-##Visualizations
+## Visualizations
 
 Based on the fact that Louisiana has the fourth highest range in
 precipitation over the course of 2021, I wanted to see if there are
@@ -257,7 +257,7 @@ fluctuate at a higher range than that in the period from 1895 to 1916.
 In particular, the precipitation in Louisiana patterns seem to be
 abnormally high from around 2002 to 2005.
 
-##Reflection
+## Reflection
 
 Weather is not an easy subject of analysis. Though it is relatively
 quantifiable, especially precipitation, it is highly variable and
@@ -313,7 +313,7 @@ statistical modeling and regression techniques like support vector
 machines, could also yield predictions of future climate and
 precipitation changes.
 
-##Conclusion
+## Conclusion
 
 My project was based on two main research questions. The first goal was
 to identify the states in the US with the most erratic weather in 2021.
@@ -334,7 +334,7 @@ Further research should focus on states with turbulent weather patterns,
 to uncover the presence of possible changes which may be associated with
 climate change and predictions for future evolution.
 
-##Bibliography
+## Bibliography
 
 Data set: “NOAA Monthly U.S. Climate Divisional Precipitation Database.”
 National Centers for Environmental Information., 31 Mar. 2022,
